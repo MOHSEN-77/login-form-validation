@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #ebf5fc;
+}
+.logo{
+  width: 60px;
+  margin-bottom: 14px;
+  border-radius: 50%;
+}
+.title{
+  color: #006c9c;
+  margin-bottom: 15px;
+  font-weight: bold;
+  size: 50px;
+}
+.form {
+  position: relative;
+  width: 350px;
+  padding: 40px 40px 60px;
+  border-radius: 10px;
+  background: #ebf5fc;
+  text-align: center;
+  box-shadow: -5px -5px 15px rgba(255, 255, 255, 0.8),
+    5px 5px 10px rgba(0, 0, 0, 0.1);
+}
+.form h2 {
+  color: #32a3b1;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+.form .input {
+  margin-top: 40px;
+  text-align: left;
+}
+.form .input .inputBox {
+  margin-top: 20px;
+}
+.form .input .inputBox label {
+  display: block;
+  color: #868686;
+  margin-bottom: 5px;
+  font-size: 18px;
+}
+.form .input .inputBox input {
+  width: 100%;
+  height: 50px;
+  color: #4CAF50;
+  background: #ebf5fc;
+  border: none;
+  outline: none;
+  padding: 5px 15px;
+  font-size: 18px;
+  border-bottom:1px solid #4CAF50;
+
+}
+.form .input .inputBox input[type="submit"] {
+  margin-top: 20px;
+  box-shadow: -2px -2px 6px rgba(255, 255, 255, 1),
+    2px 2px 6px rgba(0, 0, 0, 0.1);
+  border-bottom:none;
+  
+}
+.form .input .inputBox input[type="submit"]:active {
+  color: #006c9c;
+  margin-top: 20px;
+  box-shadow: inset -2px -2px 6px rgba(255, 255, 255, 1),
+    inset 2px 2px 6px rgba(0, 0, 0, 0.1);
+}
+.form .input .inputBox input::placeholder {
+  color: #bdcada;
+  font-size: 18px;
+}
+.forget {
+  margin-top: 30px;
+  color: #555;
+}
+.forget a {
+  color: #4CAF50;
+}
+.modal {
+  background-color: rgb(223, 28, 28);
+  /* background-color: rgb(29, 4, 255); */
+  color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  display: none;
+  font-size: 20px;
+  font-weight: bold;
+  position: absolute;
+  z-index: 999;
+  right: 10px;
+  top: 10px;
+  transition: all 1s linear;
+}
+/* === STYLES FOR VALIDATION === */
+
+/* Style for the error message spans */
+.username-validation,
+.password-validation {
+    color: #e74c3c; /* این کد رنگ متن خطا را قرمز می‌کند */
+    font-size: 12px;
+    display: block; 
+    margin-top: 4px;
+    min-height: 15px;
+}
