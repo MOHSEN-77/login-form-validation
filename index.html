@@ -6,34 +6,33 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./style.css">
-    <title>VALIDATION_FORM</title>
+    <title>Login Form Validation</title>
 </head>
 
 <body>
-    <div class="modal" style="background: rgb(223, 28, 28); display: none;">لطفا اطلاعات را به درستی وارد نمایید</div>
     <div class="form">
         <img class="logo" src="./14_07-thumb-ser.png" alt="product"/>
         <h4 class="title">DEVELOPER</h4>
         <h2>Login</h2>
-        <div class="input"> 
+        <div class="input">
           <div class="inputBox">
             <label>Username</label>
-            <input type="text" placeholder="username"  class="username" onblur="ValidationUsername()">
+            <input type="text" placeholder="username" class="username">
             <span class="username-validation"></span>
           </div>
           <div class="inputBox">
             <label>Password</label>
-            <input type="password" placeholder="password"  class="password"   onblur="ValidationPassword()" class="password">
+            <input type="password" placeholder="password" class="password">
             <span class="password-validation"></span>
           </div>
           <div class="inputBox">
-            <input type="submit" value="Signin" onclick="dataValidation()">
+            <input type="submit" value="Signin">
           </div>
         </div>
         <p class="forget">Forgot Password? <a href="#">Click Here</a></p>
     </div>
-    
-    <script src="./gemini.js"></script>
+
+    <script src="./script.js"></script>
 
 </body>
 

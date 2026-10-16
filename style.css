@@ -20,7 +20,6 @@ body {
   color: #006c9c;
   margin-bottom: 15px;
   font-weight: bold;
-  size: 50px;
 }
 .form {
   position: relative;
@@ -112,4 +111,12 @@ body {
     display: block; 
     margin-top: 4px;
     min-height: 15px;
+}
+
+/* Input states */
+.form .input .inputBox input.input-error {
+  border-bottom: 1px solid #e74c3c;
+}
+.form .input .inputBox input.input-success {
+  border-bottom: 1px solid #2ecc71;
 }
