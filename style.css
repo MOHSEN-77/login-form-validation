@@ -86,27 +86,12 @@ body {
 .forget a {
   color: #4CAF50;
 }
-.modal {
-  background-color: rgb(223, 28, 28);
-  /* background-color: rgb(29, 4, 255); */
-  color: #fff;
-  padding: 30px;
-  border-radius: 10px;
-  display: none;
-  font-size: 20px;
-  font-weight: bold;
-  position: absolute;
-  z-index: 999;
-  right: 10px;
-  top: 10px;
-  transition: all 1s linear;
-}
 /* === STYLES FOR VALIDATION === */
 
 /* Style for the error message spans */
 .username-validation,
 .password-validation {
-    color: #e74c3c; /* این کد رنگ متن خطا را قرمز می‌کند */
+    color: #e74c3c;
     font-size: 12px;
     display: block; 
     margin-top: 4px;
